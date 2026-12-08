@@ -1,4 +1,4 @@
-# <img align="left" src="https://raw.githubusercontent.com/h-gunti/h-gunti/main/assets/animation-close-up.gif" width="42" alt="jiji"/> Harini Gunti
+# <img align="left" src="https://raw.githubusercontent.com/h-gunti/h-gunti/main/assets/animation-close-up.gif" width="40" alt="jiji"/> Harini Gunti
 What do i do? i try.
 
 I enjoy experimenting with ideas, creating things from scratch and making them look good while I'm at it (with Olivia Dean and NewJeans playing in the background).
